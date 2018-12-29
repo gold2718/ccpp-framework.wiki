@@ -20,31 +20,27 @@ Note that the cap generator can substitute x_begin:x_end for x_extent
 * `vertical_level_dimension`: number of vertical interfaces
     * `integer`: units = none
 ## constants
-* `gas_constant_dry_air`: Constants
+* `gas_constant_dry_air`: Gas constant dry air
     * `real(kind=kind_phys)`: units = J kg-1 K-1
-* `specific_heat_of_dry_air_at_constant_pressure`: Constants
+* `specific_heat_of_dry_air_at_constant_pressure`: Specific heat of dry air at constant pressure
     * `real(kind=kind_phys)`: units = J kg-1 K-1
 * `latent_heat_of_vaporization_of_water_at_0c`: latent heat of vaporization of water at 0C
     * `real(kind=kind_phys)`: units = J kg-1
 * `density_of_liquid_water_at_0c`: density of liquid water at 0C
     * `real(kind=kind_phys)`: units = kg m-3
 ## coordinates
-* `latitude`: Coordinates
+* `latitude`: Latitude
     * `real(kind=kind_phys)`: units = radians
-* `longitude`: Coordinates
+* `longitude`: Longitude
     * `real(kind=kind_phys)`: units = radians
 ## state_variables
-* `surface_air_pressure`: State variables
+* `surface_air_pressure`: Surface air pressure
     * `real(kind=kind_phys)`: units = Pa
-* `dry_surface_pressure`: State variables
+* `dry_surface_pressure`: Dry surface pressure
     * `real(kind=kind_phys)`: units = Pa
-* `surface_geopotential`: State variables
+* `surface_geopotential`: Surface geopotential
     * `real(kind=kind_phys)`: units = m2 s-2
-* `unique_latitudes`: State variables
-    * `real(kind=kind_phys)`: units = radians
-* `unique_longitudes`: State variables
-    * `real(kind=kind_phys)`: units = radians
-* `temperature`: State variables
+* `temperature`: Temperature
     * `real(kind=kind_phys)`: units = K
 * `eastward_wind`: Zonal wind
     * `real(kind=kind_phys)`: units = m s-1
@@ -58,65 +54,65 @@ Note that the cap generator can substitute x_begin:x_end for x_extent
     * `real(kind=kind_phys)`: units = Pa
 * `air_pressure_of_dry_air`: Dry midpoint pressure
     * `real(kind=kind_phys)`: units = Pa
-* `pressure_thickness`: State variables
+* `pressure_thickness`: Pressure thickness
     * `real(kind=kind_phys)`: units = Pa
-* `pressure_thickness_of_dry_air`: State variables
+* `pressure_thickness_of_dry_air`: Pressure thickness of dry air
     * `real(kind=kind_phys)`: units = Pa
-* `reciprocal_of_pressure_thickness`: State variables
+* `reciprocal_of_pressure_thickness`: Reciprocal of pressure thickness
     * `real(kind=kind_phys)`: units = Pa-1
-* `reciprocal_of_pressure_thickness_of_dry_air`: State variables
+* `reciprocal_of_pressure_thickness_of_dry_air`: Reciprocal of pressure thickness of dry air
     * `real(kind=kind_phys)`: units = Pa-1
-* `natural_log_of_air_pressure`: State variables
+* `natural_log_of_air_pressure`: Natural log of air pressure
     * `real(kind=kind_phys)`: units = pmid
-* `log_of_air_pressure_of_dry_air`: State variables
+* `log_of_air_pressure_of_dry_air`: Log of air pressure of dry air
     * `real(kind=kind_phys)`: units = Pa
 * `inverse_exner_function_wrt_surface_pressure`: inverse exner function w.r.t. surface pressure, (ps/p)^(R/cp)
     * `real(kind=kind_phys)`: units = 1
-* `geopotential_height_above_surface_at_midpoints`: State variables
+* `geopotential_height_above_surface_at_midpoints`: Geopotential height above surface at midpoints
     * `real(kind=kind_phys)`: units = m
-* `constituent_mixing_ratio`: State variables
+* `constituent_mixing_ratio`: Constituent mixing ratio
     * `real(kind=kind_phys)`: units = kg/kg moist or dry air depending on type
-* `water_vapor_specific_humidity`: State variables
+* `water_vapor_specific_humidity`: Water vapor specific humidity
     * `real(kind=kind_phys)`: units = kg kg-1
-* `cloud_liquid_water_mixing_ratio`: State variables
+* `cloud_liquid_water_mixing_ratio`: Cloud liquid water mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
-* `rain_water_mixing_ratio`: State variables
+* `rain_water_mixing_ratio`: Rain water mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
-* `air_pressure_at_interface`: State variables
+* `air_pressure_at_interface`: Air pressure at interface
     * `real(kind=kind_phys)`: units = Pa
-* `interface_pressure_dry`: State variables
+* `interface_pressure_dry`: Interface pressure dry
     * `real(kind=kind_phys)`: units = Pa
-* `ln_air_pressure_at_interface`: State variables
+* `ln_air_pressure_at_interface`: Ln air pressure at interface
     * `real(kind=kind_phys)`: units = ln(Pa)
-* `ln_interface_pressure_dry`: State variables
+* `ln_interface_pressure_dry`: Ln interface pressure dry
     * `real(kind=kind_phys)`: units = ln(Pa)
-* `geopotential_height_above_surface_at_interfaces`: State variables
+* `geopotential_height_above_surface_at_interfaces`: Geopotential height above surface at interfaces
     * `real(kind=kind_phys)`: units = m
-* `vertically_integrated_total_kinetic_and_static_energy_of_initial_state`: State variables
+* `vertically_integrated_total_kinetic_and_static_energy_of_initial_state`: Vertically integrated total kinetic and static energy of initial state
     * `real(kind=kind_phys)`: units = J m-2
-* `vertically_integrated_total_kinetic_and_static_energy_of_current_state`: State variables
+* `vertically_integrated_total_kinetic_and_static_energy_of_current_state`: Vertically integrated total kinetic and static energy of current state
     * `real(kind=kind_phys)`: units = J m-2
-* `vertically_integrated_total_water_of_initial_state`: State variables
+* `vertically_integrated_total_water_of_initial_state`: Vertically integrated total water of initial state
     * `real(kind=kind_phys)`: units = Pa s2 m-1
-* `vertically_integrated_total_water_of_new_state`: State variables
+* `vertically_integrated_total_water_of_new_state`: Vertically integrated total water of new state
     * `real(kind=kind_phys)`: units = Pa s2 m-1
-* `tendency_of_temperature`: State variables
+* `tendency_of_temperature`: Tendency of temperature
     * `real(kind=kind_phys)`: units = K s-1
-* `total_tendency_of_temperature`: State variables
+* `total_tendency_of_temperature`: Total tendency of temperature
     * `real(kind=kind_phys)`: units = K s-1
-* `tendency_of_potential_temperature`: State variables
+* `tendency_of_potential_temperature`: Tendency of potential temperature
     * `real(kind=kind_phys)`: units = K s-1
-* `total_tendency_of_potential_temperature`: State variables
+* `total_tendency_of_potential_temperature`: Total tendency of potential temperature
     * `real(kind=kind_phys)`: units = K s-1
-* `tendency_of_eastward_wind`: State variables
+* `tendency_of_eastward_wind`: Tendency of eastward wind
     * `real(kind=kind_phys)`: units = m s-2
-* `tendency_of_northward_wind`: State variables
+* `tendency_of_northward_wind`: Tendency of northward wind
     * `real(kind=kind_phys)`: units = m s-2
-* `surface_energy_flux`: State variables
+* `surface_energy_flux`: Surface energy flux
     * `real(kind=kind_phys)`: units = W m-2
-* `cumulative_boundary_flux_of_total_energy`: State variables
+* `cumulative_boundary_flux_of_total_energy`: Cumulative boundary flux of total energy
     * `real(kind=kind_phys)`: units = W m-2
-* `cumulative_boundary_flux_of_total_water`: State variables
+* `cumulative_boundary_flux_of_total_water`: Cumulative boundary flux of total water
     * `real(kind=kind_phys)`: units = W m-2
 * `reference_pressure_at_sea_level`: reference pressure at sea level
     * `real(kind=kind_phys)`: units = mb
