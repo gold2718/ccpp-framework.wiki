@@ -1,11 +1,126 @@
+# CCPP Standard Name Library
+## dimensions
+Note that the cap generator can substitute x_begin:x_end for x_extent
+* `horizontal_dimension`: Size horizontal dimension
+    * `integer`: units = none
 * `horizontal_loop_extent`: Number of items in horizontal dimension to use
+    * `integer`: units = none
 * `horizontal_loop_begin`: Beginning index of horizontal dimension to use
+    * `integer`: units = none
 * `horizontal_loop_end`: Ending index of horizontal dimension to use
-
-Note that the cap generator can use the above interchangeably, as necessary
-
+    * `integer`: units = none
 * `thread_block_number`: Number of current thread block
+    * `integer`: units = none
 * `thread_block_begin`: Beginning index of all thread blocks
+    * `integer`: units = none
 * `thread_block_end`: Ending index of all thread blocks
-
-Note that the cap generator can use the above interchangeably, as necessary
+    * `integer`: units = none
+* `vertical_layer_dimension`: number of vertical levels
+    * `integer`: units = none
+* `vertical_level_dimension`: number of vertical interfaces
+    * `integer`: units = none
+## constants
+* `gas_constant_dry_air`: Constants
+    * `real(kind=kind_phys)`: units = J kg-1 K-1
+* `specific_heat_of_dry_air_at_constant_pressure`: Constants
+    * `real(kind=kind_phys)`: units = J kg-1 K-1
+* `latent_heat_of_vaporization_of_water_at_0c`: latent heat of vaporization of water at 0C
+    * `real(kind=kind_phys)`: units = J kg-1
+* `density_of_liquid_water_at_0c`: density of liquid water at 0C
+    * `real(kind=kind_phys)`: units = kg m-3
+## coordinates
+* `latitude`: Coordinates
+    * `real(kind=kind_phys)`: units = radians
+* `longitude`: Coordinates
+    * `real(kind=kind_phys)`: units = radians
+## state_variables
+* `surface_air_pressure`: State variables
+    * `real(kind=kind_phys)`: units = Pa
+* `dry_surface_pressure`: State variables
+    * `real(kind=kind_phys)`: units = Pa
+* `surface_geopotential`: State variables
+    * `real(kind=kind_phys)`: units = m2 s-2
+* `unique_latitudes`: State variables
+    * `real(kind=kind_phys)`: units = radians
+* `unique_longitudes`: State variables
+    * `real(kind=kind_phys)`: units = radians
+* `temperature`: State variables
+    * `real(kind=kind_phys)`: units = K
+* `eastward_wind`: Zonal wind
+    * `real(kind=kind_phys)`: units = m s-1
+* `northward_wind`: Meridional wind
+    * `real(kind=kind_phys)`: units = m s-1
+* `dry_static_energy_content_of_atmosphere_layer`: Dry static energy
+    * `real(kind=kind_phys)`: units = J m-2
+* `lagrangian_tendency_of_air_pressure`: Vertical pressure velocity
+    * `real(kind=kind_phys)`: units = Pa s-1
+* `air_pressure`: Midpoint air pressure
+    * `real(kind=kind_phys)`: units = Pa
+* `air_pressure_of_dry_air`: Dry midpoint pressure
+    * `real(kind=kind_phys)`: units = Pa
+* `pressure_thickness`: State variables
+    * `real(kind=kind_phys)`: units = Pa
+* `pressure_thickness_of_dry_air`: State variables
+    * `real(kind=kind_phys)`: units = Pa
+* `reciprocal_of_pressure_thickness`: State variables
+    * `real(kind=kind_phys)`: units = Pa-1
+* `reciprocal_of_pressure_thickness_of_dry_air`: State variables
+    * `real(kind=kind_phys)`: units = Pa-1
+* `natural_log_of_air_pressure`: State variables
+    * `real(kind=kind_phys)`: units = pmid
+* `log_of_air_pressure_of_dry_air`: State variables
+    * `real(kind=kind_phys)`: units = Pa
+* `inverse_exner_function_wrt_surface_pressure`: inverse exner function w.r.t. surface pressure, (ps/p)^(R/cp)
+    * `real(kind=kind_phys)`: units = 1
+* `geopotential_height_above_surface_at_midpoints`: State variables
+    * `real(kind=kind_phys)`: units = m
+* `constituent_mixing_ratio`: State variables
+    * `real(kind=kind_phys)`: units = kg/kg moist or dry air depending on type
+* `water_vapor_specific_humidity`: State variables
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `cloud_liquid_water_mixing_ratio`: State variables
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `rain_water_mixing_ratio`: State variables
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `air_pressure_at_interface`: State variables
+    * `real(kind=kind_phys)`: units = Pa
+* `interface_pressure_dry`: State variables
+    * `real(kind=kind_phys)`: units = Pa
+* `ln_air_pressure_at_interface`: State variables
+    * `real(kind=kind_phys)`: units = ln(Pa)
+* `ln_interface_pressure_dry`: State variables
+    * `real(kind=kind_phys)`: units = ln(Pa)
+* `geopotential_height_above_surface_at_interfaces`: State variables
+    * `real(kind=kind_phys)`: units = m
+* `vertically_integrated_total_kinetic_and_static_energy_of_initial_state`: State variables
+    * `real(kind=kind_phys)`: units = J m-2
+* `vertically_integrated_total_kinetic_and_static_energy_of_current_state`: State variables
+    * `real(kind=kind_phys)`: units = J m-2
+* `vertically_integrated_total_water_of_initial_state`: State variables
+    * `real(kind=kind_phys)`: units = Pa s2 m-1
+* `vertically_integrated_total_water_of_new_state`: State variables
+    * `real(kind=kind_phys)`: units = Pa s2 m-1
+* `tendency_of_temperature`: State variables
+    * `real(kind=kind_phys)`: units = K s-1
+* `total_tendency_of_temperature`: State variables
+    * `real(kind=kind_phys)`: units = K s-1
+* `tendency_of_potential_temperature`: State variables
+    * `real(kind=kind_phys)`: units = K s-1
+* `total_tendency_of_potential_temperature`: State variables
+    * `real(kind=kind_phys)`: units = K s-1
+* `tendency_of_eastward_wind`: State variables
+    * `real(kind=kind_phys)`: units = m s-2
+* `tendency_of_northward_wind`: State variables
+    * `real(kind=kind_phys)`: units = m s-2
+* `surface_energy_flux`: State variables
+    * `real(kind=kind_phys)`: units = W m-2
+* `cumulative_boundary_flux_of_total_energy`: State variables
+    * `real(kind=kind_phys)`: units = W m-2
+* `cumulative_boundary_flux_of_total_water`: State variables
+    * `real(kind=kind_phys)`: units = W m-2
+* `reference_pressure_at_sea_level`: reference pressure at sea level
+    * `real(kind=kind_phys)`: units = mb
+* `exner_function`: exner function
+    * `real(kind=kind_phys)`: units = none
+* `potential_temperature`: potential temperature
+    * `real(kind=kind_phys)`: units = K
