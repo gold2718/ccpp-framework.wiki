@@ -72,12 +72,6 @@ Note that the cap generator can substitute x_begin:x_end for x_extent
     * `real(kind=kind_phys)`: units = m
 * `constituent_mixing_ratio`: Constituent mixing ratio
     * `real(kind=kind_phys)`: units = kg/kg moist or dry air depending on type
-* `water_vapor_specific_humidity`: Water vapor specific humidity
-    * `real(kind=kind_phys)`: units = kg kg-1
-* `cloud_liquid_water_mixing_ratio`: Cloud liquid water mixing ratio
-    * `real(kind=kind_phys)`: units = kg kg-1
-* `rain_water_mixing_ratio`: Rain water mixing ratio
-    * `real(kind=kind_phys)`: units = kg kg-1
 * `air_pressure_at_interface`: Air pressure at interface
     * `real(kind=kind_phys)`: units = Pa
 * `interface_pressure_dry`: Interface pressure dry
@@ -120,3 +114,30 @@ Note that the cap generator can substitute x_begin:x_end for x_extent
     * `real(kind=kind_phys)`: units = none
 * `potential_temperature`: potential temperature
     * `real(kind=kind_phys)`: units = K
+## constituents
+* `water_vapor_specific_humidity`: Water vapor specific humidity
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `cloud_liquid_water_mixing_ratio`: Cloud liquid water mixing ratio
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `rain_water_mixing_ratio`: Rain water mixing ratio
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `volume_mixing_ratio_ch4`: CH4 volume mixing ratio
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `volume_mixing_ratio_co`: CO volume mixing ratio
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `volume_mixing_ratio_co2`: CO2 volume mixing ratio
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `volume_mixing_ratio_ccl4`: CCL4 volume mixing ratio
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `volume_mixing_ratio_cfc11`: CFC11 volume mixing ratio
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `volume_mixing_ratio_cfc12`: CFC12 volume mixing ratio
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `volume_mixing_ratio_cfc113`: CFC113 volume mixing ratio
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `volume_mixing_ratio_cfc22`: CFC22 volume mixing ratio
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `volume_mixing_ratio_o2`: O2 volume mixing ratio
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `volume_mixing_ratio_n2o`: N2O volume mixing ratio
+    * `real(kind=kind_phys)`: units = kg kg-1
