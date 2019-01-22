@@ -7,7 +7,6 @@
 [constituents](#constituents)
 [standard_variables](#standard_variables)
 
-<a name="dimensions"/>
 ## dimensions
 Note that the cap generator can substitute x_begin:x_end for x_extent
 * `horizontal_dimension`: Size horizontal dimension
@@ -28,7 +27,6 @@ Note that the cap generator can substitute x_begin:x_end for x_extent
     * `integer`: units = none
 * `vertical_level_dimension`: number of vertical interfaces
     * `integer`: units = none
-<a name="constants"/>
 ## constants
 * `gas_constant_dry_air`: Gas constant dry air
     * `real(kind=kind_phys)`: units = J kg-1 K-1
@@ -38,13 +36,11 @@ Note that the cap generator can substitute x_begin:x_end for x_extent
     * `real(kind=kind_phys)`: units = J kg-1
 * `density_of_liquid_water_at_0c`: density of liquid water at 0C
     * `real(kind=kind_phys)`: units = kg m-3
-<a name="coordinates"/>
 ## coordinates
 * `latitude`: Latitude
     * `real(kind=kind_phys)`: units = radians
 * `longitude`: Longitude
     * `real(kind=kind_phys)`: units = radians
-<a name="state_variables"/>
 ## state_variables
 * `surface_air_pressure`: Surface air pressure
     * `real(kind=kind_phys)`: units = Pa
@@ -126,7 +122,6 @@ Note that the cap generator can substitute x_begin:x_end for x_extent
     * `real(kind=kind_phys)`: units = none
 * `potential_temperature`: potential temperature
     * `real(kind=kind_phys)`: units = K
-<a name="constituents"/>
 ## constituents
 * `water_vapor_specific_humidity`: Water vapor specific humidity
     * `real(kind=kind_phys)`: units = kg kg-1
@@ -154,7 +149,6 @@ Note that the cap generator can substitute x_begin:x_end for x_extent
     * `real(kind=kind_phys)`: units = kg kg-1
 * `volume_mixing_ratio_n2o`: N2O volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
-<a name="standard_variables"/>
 ## standard_variables
 Standard / required CCPP variables
 * `ccpp_error_message`: Error message for error handling in CCPP
