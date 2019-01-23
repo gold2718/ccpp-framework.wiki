@@ -1,11 +1,11 @@
 # CCPP Standard Name Library
-##### Table of Contents
-[dimensions](#dimensions)
-[constants](#constants)
-[coordinates](#coordinates)
-[state_variables](#state_variables)
-[constituents](#constituents)
-[standard_variables](#standard_variables)
+#### Table of Contents
+* [dimensions](#dimensions)
+* [constants](#constants)
+* [coordinates](#coordinates)
+* [state_variables](#state_variables)
+* [constituents](#constituents)
+* [standard_variables](#standard_variables)
 
 ## dimensions
 Note that the cap generator can substitute x_begin:x_end for x_extent
@@ -98,17 +98,21 @@ Note that the cap generator can substitute x_begin:x_end for x_extent
     * `real(kind=kind_phys)`: units = Pa s2 m-1
 * `vertically_integrated_total_water_of_new_state`: Vertically integrated total water of new state
     * `real(kind=kind_phys)`: units = Pa s2 m-1
-* `tendency_of_temperature`: Tendency of temperature
+* `tendency_of_temperature`: Change in temperature from a parameterization
     * `real(kind=kind_phys)`: units = K s-1
-* `total_tendency_of_temperature`: Total tendency of temperature
+* `total_tendency_of_temperature`: Total change in temperature from a                               physics suite
     * `real(kind=kind_phys)`: units = K s-1
-* `tendency_of_potential_temperature`: Tendency of potential temperature
+* `tendency_of_potential_temperature`: Change in potential temperature from a parameterization
     * `real(kind=kind_phys)`: units = K s-1
 * `total_tendency_of_potential_temperature`: Total tendency of potential temperature
     * `real(kind=kind_phys)`: units = K s-1
-* `tendency_of_eastward_wind`: Tendency of eastward wind
+* `tendency_of_eastward_wind`: Change in zonal wind from a parameterization
     * `real(kind=kind_phys)`: units = m s-2
-* `tendency_of_northward_wind`: Tendency of northward wind
+* `total_tendency_of_eastward_wind`: Total tendency of eastward wind
+    * `real(kind=kind_phys)`: units = m s-2
+* `tendency_of_northward_wind`: Change in meridional from a parameterization
+    * `real(kind=kind_phys)`: units = m s-2
+* `total_tendency_of_northward_wind`: Total tendency of northward wind
     * `real(kind=kind_phys)`: units = m s-2
 * `surface_energy_flux`: Surface energy flux
     * `real(kind=kind_phys)`: units = W m-2
