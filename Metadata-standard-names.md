@@ -36,12 +36,15 @@ Note that the cap generator can substitute x_begin:x_end for x_extent
     * `real(kind=kind_phys)`: units = J kg-1
 * `density_of_liquid_water_at_0c`: density of liquid water at 0C
     * `real(kind=kind_phys)`: units = kg m-3
+* `ratio_of_dry_air_to_water_vapor_gas_constants_minus_one`: (Rwv / Rdair) - 1.0
+    * `real(kind=kind_phys)`: units = 1
 ## coordinates
 * `latitude`: Latitude
     * `real(kind=kind_phys)`: units = radians
 * `longitude`: Longitude
     * `real(kind=kind_phys)`: units = radians
 ## state_variables
+Note that appending '_from_previous_timestep' to standard_names in this section yields another valid standard_name
 * `surface_air_pressure`: Surface air pressure
     * `real(kind=kind_phys)`: units = Pa
 * `dry_surface_pressure`: Dry surface pressure
