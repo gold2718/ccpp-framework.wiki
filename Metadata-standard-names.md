@@ -27,6 +27,10 @@ Note that the cap generator can substitute x_begin:x_end for x_extent
     * `integer`: units = none
 * `vertical_level_dimension`: number of vertical interfaces
     * `integer`: units = none
+* `vertical_surface`: index of surface
+    * `integer`: units = none
+* `vertical_toa`: index of top of atmosphere
+    * `integer`: units = none
 ## constants
 * `gas_constant_dry_air`: Gas constant dry air
     * `real(kind=kind_phys)`: units = J kg-1 K-1
