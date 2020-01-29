@@ -8,8 +8,23 @@
 * [standard_variables](#standard_variables)
 
 ## dimensions
-Dimension standard names come in sets of six                     related standard names for each dimension:                     ```                     [dim_name]_dimension -- The full dimension size                     [dim_name]_loop_extent -- Size of dim for current call                     [dim_name]_begin - Start index for dimension                     [dim_name]_end - End index for dimension                     [dim_name]_index - Single index for dimension                     [dim_name]_selection - Array of selected indices for dimension                     ```                     Note that the cap generator may substitute among                     standard names in this category in order to                     properly call suite parts and individual                     schemes. In the substitutions below, the name on                     the left is the standard_name in the dimensions                     field of the caller while the name(s) on the right                     is (are) the standard name(s) of the callee (in                     the form used in the subroutine call).                     ```                     [dim_name]_dimension ==> 1:[dim_name]_loop_extent                     [dim_name]_loop_extent ==> 1:[dim_name]_loop_extent                     [dim_name]_begin:[dim_name]_end ==> 1:[dim_name]_loop_extent                     [dim_name]_begin:[dim_name]_end ==> 1:[dim_name]_dimension                     ```                     Also note that horizontal_dimension should be used in                     xxx_[timestep_]init and xxx_[timestep_]final routines                     but not in xxx_run routines.                      Below are the currently recognized dimension types
-* `horizontal_dimension`: Size horizontal dimension
+Dimension standard names come in sets of six related standard names for each dimension:
+```
+[dim_name]_dimension -- The full dimension size
+[dim_name]_loop_extent -- Size of dim for current call
+[dim_name]_begin - Start index for dimension
+[dim_name]_end - End index for dimension
+[dim_name]_index - Single index for dimension
+[dim_name]_selection - Array of selected indices for dimension
+```
+Note that the cap generator may substitute among standard names in this category in order to properly call suite parts and individual schemes. In the substitutions below, the name on the left is the standard_name in the dimensions field of the caller while the name(s) on the right is (are) the standard name(s) of the callee (in the form used in the subroutine call).
+```
+[dim_name]_dimension ==> 1:[dim_name]_loop_extent
+[dim_name]_loop_extent ==> 1:[dim_name]_loop_extent
+[dim_name]_begin:[dim_name]_end ==> 1:[dim_name]_loop_extent
+[dim_name]_begin:[dim_name]_end ==> 1:[dim_name]_dimension
+``` Also note that horizontal_dimension should be used in xxx_[timestep_]init and xxx_[timestep_]final routines but not in xxx_run routines.
+\n Below are the currently recognized dimension types\n* `horizontal_dimension`: Size horizontal dimension
     * `integer`: units = count
 * `vertical_layer_dimension`: number of vertical levels
     * `integer`: units = count
@@ -42,8 +57,7 @@ Dimension standard names come in sets of six                     related standar
 * `longitude`: Longitude
     * `real(kind=kind_phys)`: units = radians
 ## state_variables
-Note that appending '_from_previous_timestep' to standard_names in this section yields another valid standard_name
-* `surface_air_pressure`: Surface air pressure
+Note that appending '_from_previous_timestep' to standard_names in this section yields another valid standard_name* `surface_air_pressure`: Surface air pressure
     * `real(kind=kind_phys)`: units = Pa
 * `dry_surface_pressure`: Dry surface pressure
     * `real(kind=kind_phys)`: units = Pa
@@ -157,8 +171,7 @@ Note that appending '_from_previous_timestep' to standard_names in this section 
 * `volume_mixing_ratio_n2o`: N2O volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
 ## standard_variables
-Standard / required CCPP variables
-* `ccpp_error_message`: Error message for error handling in CCPP
+Standard / required CCPP variables* `ccpp_error_message`: Error message for error handling in CCPP
     * `character(kind=len=512)`: units = 1
 * `ccpp_error_flag`: Error flag for error handling in CCPP
     * `integer(kind=)`: units = flag
