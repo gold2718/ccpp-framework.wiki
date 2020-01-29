@@ -8,28 +8,22 @@
 * [standard_variables](#standard_variables)
 
 ## dimensions
-Note that the cap generator can substitute x_begin:x_end for x_extent
+Dimension standard names come in sets of six                     related standard names for each dimension:                     [dim_name]_dimension -- The full dimension size                     [dim_name]_loop_extent -- Size of dim for current call                     [dim_name]_begin - Start index for dimension                     [dim_name]_end - End index for dimension                     [dim_name]_index - Single index for dimension                     [dim_name]_selection - Array of selected indices                     for dimension                     Note that the cap generator may substitute among                     standard names in this category in order to                     properly call suite parts and individual                     schemes. In the substitutions below, the name on                     the left is the standard_name in the dimensions                     field of the caller while the name(s) on the right                     is (are) the standard name(s) of the callee (in                     the form used in the subroutine call).                     [dim_name]_dimension ==> 1:[dim_name]_loop_extent                     [dim_name]_loop_extent ==> 1:[dim_name]_loop_extent                     [dim_name]_begin:[dim_name]_end ==> 1:[dim_name]_loop_extent                     [dim_name]_begin:[dim_name]_end ==> 1:[dim_name]_dimension                     Also note that horizontal_dimension should be used in                     xxx_[timestep_]init and xxx_[timestep_]final routines                     but not in xxx_run routines.                     Below are the currently recognized dimension types
 * `horizontal_dimension`: Size horizontal dimension
-    * `integer`: units = none
-* `horizontal_loop_extent`: Number of items in horizontal dimension to use
-    * `integer`: units = none
-* `horizontal_loop_begin`: Beginning index of horizontal dimension to use
-    * `integer`: units = none
-* `horizontal_loop_end`: Ending index of horizontal dimension to use
-    * `integer`: units = none
-* `thread_block_number`: Number of current thread block
-    * `integer`: units = none
-* `thread_block_begin`: Beginning index of all thread blocks
-    * `integer`: units = none
-* `thread_block_end`: Ending index of all thread blocks
-    * `integer`: units = none
+    * `integer`: units = count
 * `vertical_layer_dimension`: number of vertical levels
-    * `integer`: units = none
-* `vertical_level_dimension`: number of vertical interfaces
-    * `integer`: units = none
-* `vertical_surface`: index of surface
-    * `integer`: units = none
-* `vertical_toa`: index of top of atmosphere
+    * `integer`: units = count
+* `vertical_interface_dimension`: number of vertical interfaces
+    * `integer`: units = count
+* `index_of_bottom_vertical_layer`: Index of bottom vertical layer
+    * `integer`: units = index
+* `index_of_top_vertical_layer`: Index of top vertical layer
+    * `integer`: units = index
+* `index_of_bottom_vertical_interface`: Index of bottom vertical interface
+    * `integer`: units = index
+* `index_of_top_vertical_interface`: Index of top vertical interface
+    * `integer`: units = index
+* `thread_block_dimension`: Number of thread blocks
     * `integer`: units = none
 ## constants
 * `gas_constant_dry_air`: Gas constant dry air
@@ -136,6 +130,8 @@ Note that appending '_from_previous_timestep' to standard_names in this section 
 ## constituents
 * `water_vapor_specific_humidity`: Water vapor specific humidity
     * `real(kind=kind_phys)`: units = kg kg-1
+* `water_vapor_mole_fraction`: Water vapor mole fraction
+    * `real(kind=kind_phys)`: units = mole mole-1
 * `cloud_liquid_water_mixing_ratio`: Cloud liquid water mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
 * `rain_water_mixing_ratio`: Rain water mixing ratio
@@ -165,4 +161,4 @@ Standard / required CCPP variables
 * `ccpp_error_message`: Error message for error handling in CCPP
     * `character(kind=len=512)`: units = 1
 * `ccpp_error_flag`: Error flag for error handling in CCPP
-    * `integer(kind=)`: units = 1
+    * `integer(kind=)`: units = flag
