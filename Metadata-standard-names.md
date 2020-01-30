@@ -4,6 +4,7 @@
 * [constants](#constants)
 * [coordinates](#coordinates)
 * [state_variables](#state_variables)
+* [diagnostics](#diagnostics)
 * [constituents](#constituents)
 * [standard_variables](#standard_variables)
 
@@ -25,7 +26,7 @@ Note that the cap generator may substitute among standard names in this category
 [dim_name]_begin:[dim_name]_end ==> 1:[dim_name]_dimension
 ```
 Also note that horizontal_dimension should be used in xxx_[timestep_]init and xxx_[timestep_]final routines but not in xxx_run routines.
-\n Below are the currently recognized dimension types\n
+Below are the currently recognized dimension types
 * `horizontal_dimension`: Size horizontal dimension
     * `integer`: units = count
 * `vertical_layer_dimension`: number of vertical levels
@@ -49,6 +50,8 @@ Also note that horizontal_dimension should be used in xxx_[timestep_]init and xx
     * `real(kind=kind_phys)`: units = J kg-1 K-1
 * `latent_heat_of_vaporization_of_water_at_0c`: latent heat of vaporization of water at 0C
     * `real(kind=kind_phys)`: units = J kg-1
+* `density_of dry_air_at_STP`: Density of dry air at STP
+    * `None(kind=kind_phys)`: units = kg m-3
 * `density_of_liquid_water_at_0c`: density of liquid water at 0C
     * `real(kind=kind_phys)`: units = kg m-3
 * `ratio_of_dry_air_to_water_vapor_gas_constants_minus_one`: (Rwv / Rdair) - 1.0
@@ -58,15 +61,19 @@ Also note that horizontal_dimension should be used in xxx_[timestep_]init and xx
     * `real(kind=kind_phys)`: units = radians
 * `longitude`: Longitude
     * `real(kind=kind_phys)`: units = radians
+* `gravitational_acceleration`: Gravitational acceleration
+    * `real(kind=kind_phys)`: units = m s-2
 ## state_variables
 Note that appending '_from_previous_timestep' to standard_names in this section yields another valid standard_name
 * `surface_air_pressure`: Surface air pressure
     * `real(kind=kind_phys)`: units = Pa
-* `dry_surface_pressure`: Dry surface pressure
+* `surface_pressure_of_dry_air`: Surface pressure of dry air
     * `real(kind=kind_phys)`: units = Pa
-* `surface_geopotential`: Surface geopotential
+* `geopotential_at_surface`: Geopotential at surface
     * `real(kind=kind_phys)`: units = m2 s-2
 * `temperature`: Temperature
+    * `real(kind=kind_phys)`: units = K
+* `temperature_from_previous_timestep`: Temperature from previous timestep
     * `real(kind=kind_phys)`: units = K
 * `eastward_wind`: Zonal wind
     * `real(kind=kind_phys)`: units = m s-1
@@ -94,19 +101,19 @@ Note that appending '_from_previous_timestep' to standard_names in this section 
     * `real(kind=kind_phys)`: units = Pa
 * `inverse_exner_function_wrt_surface_pressure`: inverse exner function w.r.t. surface pressure, (ps/p)^(R/cp)
     * `real(kind=kind_phys)`: units = 1
-* `geopotential_height_above_surface_at_midpoints`: Geopotential height above surface at midpoints
+* `geopotential`: Geopotential
     * `real(kind=kind_phys)`: units = m
 * `constituent_mixing_ratio`: Constituent mixing ratio
     * `real(kind=kind_phys)`: units = kg/kg moist or dry air depending on type
 * `air_pressure_at_interface`: Air pressure at interface
     * `real(kind=kind_phys)`: units = Pa
-* `interface_pressure_dry`: Interface pressure dry
+* `air_pressure_of_dry_air_at_interface`: Air pressure of dry air at interface
     * `real(kind=kind_phys)`: units = Pa
-* `ln_air_pressure_at_interface`: Ln air pressure at interface
+* `natural_log_of_air_pressure_at_interface`: Natural log of air pressure at interface
     * `real(kind=kind_phys)`: units = ln(Pa)
-* `ln_interface_pressure_dry`: Ln interface pressure dry
+* `natural_log_of_air_pressure_of_dry_air_at_interface`: Natural log of air pressure of dry air at interface
     * `real(kind=kind_phys)`: units = ln(Pa)
-* `geopotential_height_above_surface_at_interfaces`: Geopotential height above surface at interfaces
+* `geopotential_at_interface`: Geopotential at interface
     * `real(kind=kind_phys)`: units = m
 * `vertically_integrated_total_kinetic_and_static_energy_of_initial_state`: Vertically integrated total kinetic and static energy of initial state
     * `real(kind=kind_phys)`: units = J m-2
@@ -144,6 +151,13 @@ Note that appending '_from_previous_timestep' to standard_names in this section 
     * `real(kind=kind_phys)`: units = none
 * `potential_temperature`: potential temperature
     * `real(kind=kind_phys)`: units = K
+* `pressure_dependent_gas_constant_of_dry_air`: Pressure dependent gas constant of dry air
+    * `real(kind=kind_phys)`: units = J kg-1 K-1
+* `pressure_dependent_ratio_of_dry_air_to_water_vapor_gas_constants_minus_one`: (Rwv / Rdair) - 1.0
+    * `real(kind=kind_phys)`: units = 1
+## diagnostics
+* `total_precipitation_at_surface`: Total precipitation at surface
+    * `real(kind=kind_phys)`: units = m s-1
 ## constituents
 * `water_vapor_specific_humidity`: Water vapor specific humidity
     * `real(kind=kind_phys)`: units = kg kg-1
